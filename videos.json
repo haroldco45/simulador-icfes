@@ -1,11 +1,5 @@
 [
  {
-  "id": "hya055CjFiY",
-  "titulo": "Conozca la herramienta virtual del ICFES para las pruebas Saber 11 | Noticias Caracol",
-  "canal": "Noticias Caracol",
-  "area": null
- },
- {
   "id": "MvJuDP4i7T4",
   "titulo": "Caja de herramientas ICFES",
   "canal": "Ministerio de Educación Nacional",
@@ -18,15 +12,21 @@
   "area": null
  },
  {
+  "id": "hya055CjFiY",
+  "titulo": "Conozca la herramienta virtual del ICFES para las pruebas Saber 11 | Noticias Caracol",
+  "canal": "Noticias Caracol",
+  "area": null
+ },
+ {
   "id": "AOyksAoSQr4",
   "titulo": "Lectura Crítica: Tips para la Prueba Saber 11° (ICFES) ¡Consejos imperdibles!",
   "canal": "PreICFES y PreUNAL: Filadd Colombia",
   "area": "lc"
  },
  {
-  "id": "jjO21znJdiE",
-  "titulo": "Guía para resolver las preguntas de lectura crítica del ICFES",
-  "canal": "Sergio Perez",
+  "id": "4PGe0Jd6jN8",
+  "titulo": "Método Paso a Paso para Resolver Preguntas de Lectura Crítica en el Saber 11",
+  "canal": "Praxis Thinks",
   "area": "lc"
  },
  {
@@ -42,15 +42,15 @@
   "area": "mat"
  },
  {
-  "id": "fRICy7KXvoo",
-  "titulo": "Preguntas de CIENCIAS SOCIALES Y CIUDADANAS - ICFES 2026",
-  "canal": "Aprende con Maye",
-  "area": "soc"
- },
- {
   "id": "H68CXoVBZDo",
   "titulo": "5 Preguntas típicas del ICFES-Saber 11 (Sociales y Competencias Ciudadanas)",
   "canal": "Clases con Juan",
+  "area": "soc"
+ },
+ {
+  "id": "B_uszGdo5cc",
+  "titulo": "Interpretación y análisis de perspectivas: Saber 11 Sociales",
+  "canal": "SocialesLab",
   "area": "soc"
  },
  {
@@ -66,15 +66,15 @@
   "area": "cn"
  },
  {
-  "id": "nrAgMic77jw",
-  "titulo": "Prueba de inglés ICFES Saber 11 explicada desde cero | Guía 2026",
-  "canal": "Teacher Mora",
+  "id": "5BplX-OPEyU",
+  "titulo": "EN VIVO Inglés para el ICFES (Prueba Saber 11°) #SemanaFiladd",
+  "canal": "PreICFES y PreUNAL: Filadd Colombia",
   "area": "ing"
  },
  {
-  "id": "Px4WqsWy7JQ",
-  "titulo": "Inglés | Preguntas ICFES Examen Saber 11 del 15 de marzo de 2026",
-  "canal": "POLITECNICO LOS ALPES",
+  "id": "FhNr7E1D7Y8",
+  "titulo": "Ejercicios de inglés ICFES - SABER 11 / SABER PRO",
+  "canal": "Patydice",
   "area": "ing"
  },
  {
